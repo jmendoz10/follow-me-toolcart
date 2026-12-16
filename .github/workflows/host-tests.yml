@@ -1,0 +1,15 @@
+name: Host tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check sensor protocol consistency
+        run: cmp include/SensorProtocol.h arduino/Uno_Three_Ultrasonics_UART/SensorProtocol.h
+      - name: Test ESP32 logic with simulated peripherals
+        run: bash tests_host/run.sh
+      - name: Test camera tracking calculations
+        run: python3 -m unittest discover -s pi -p 'test_*.py' -v
