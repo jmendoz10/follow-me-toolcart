@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "path": "sharkchair_remote"
+    }
+  ],
+  "extensions": {
+    "recommendations": [
+      "Dart-Code.flutter",
+      "Dart-Code.dart-code"
+    ]
+  }
+}
