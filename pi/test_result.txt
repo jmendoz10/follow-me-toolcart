@@ -1,0 +1,8 @@
+test_calibration_uses_stable_measurements (test_tracking.TrackingTests.test_calibration_uses_stable_measurements) ... ok
+test_controller_limits_and_distance (test_tracking.TrackingTests.test_controller_limits_and_distance) ... ok
+test_protocol_only_uses_recent_frames (test_tracking.TrackingTests.test_protocol_only_uses_recent_frames) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.006s
+
+OK

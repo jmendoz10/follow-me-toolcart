@@ -1,0 +1,5 @@
+PASS camera integration: 3653 assertions
+PASS app ultrasonic switch: 32 assertions
+PASS three-mode/direction-only: 501 assertions
+PASS temporary bypass: 81 assertions; sensor limits bypassed, neutral/mode/lease/disconnect/off retained.
+PASS: 2157 assertions across thresholds, motor frames, UART faults, modes, joystick and BLE status.
